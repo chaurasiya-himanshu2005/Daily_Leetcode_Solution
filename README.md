@@ -208,6 +208,7 @@ I have just started by coding journey basically started from since 1st january b
 | [1823-find-the-winner-of-the-circular-game](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2409-count-days-spent-together](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2409-count-days-spent-together/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
+| [2523-closest-prime-numbers-in-range](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
 | [2739-total-distance-traveled](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2739-total-distance-traveled/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
@@ -741,4 +742,20 @@ I have just started by coding journey basically started from since 1st january b
 | ------- | ------- |
 | [0547-number-of-provinces](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0547-number-of-provinces/) | Medium |
 | [0841-keys-and-rooms](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0841-keys-and-rooms/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
+## Prime Number Sieve
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
 <!---LeetCode Topics End-->
