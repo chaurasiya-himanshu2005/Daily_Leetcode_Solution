@@ -153,6 +153,7 @@ I have just started by coding journey basically started from since 1st january b
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1046-last-stone-weight](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1046-last-stone-weight/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1207-unique-number-of-occurrences/) | Easy |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1497-check-if-array-pairs-are-divisible-by-k/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
@@ -304,6 +305,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0542-01-matrix](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0542-01-matrix/) | Medium |
 | [0867-transpose-matrix](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0867-transpose-matrix/) | Easy |
 | [0994-rotting-oranges](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0994-rotting-oranges/) | Medium |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -348,6 +350,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0704-binary-search](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
