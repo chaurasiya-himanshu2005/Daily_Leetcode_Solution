@@ -175,6 +175,7 @@ I have just started by coding journey basically started from since 1st january b
 | [3727-maximum-alternating-sum-of-squares](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3731-find-missing-elements/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3759-count-elements-with-at-least-k-greater-values/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3904-smallest-stable-index-ii/) | Medium |
@@ -292,6 +293,7 @@ I have just started by coding journey basically started from since 1st january b
 | [2567-minimum-score-by-changing-two-elements](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3731-find-missing-elements/) | Easy |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3759-count-elements-with-at-least-k-greater-values/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -355,6 +357,7 @@ I have just started by coding journey basically started from since 1st january b
 | [2089-find-target-indices-after-sorting-array](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2540-minimum-common-value](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2540-minimum-common-value/) | Easy |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3759-count-elements-with-at-least-k-greater-values/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -673,6 +676,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0240-search-a-2d-matrix-ii](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3759-count-elements-with-at-least-k-greater-values/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -687,6 +691,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0215-kth-largest-element-in-an-array](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3759-count-elements-with-at-least-k-greater-values/) | Medium |
 ## K-D Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
