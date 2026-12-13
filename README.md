@@ -88,6 +88,7 @@ I have just started by coding journey basically started from since 1st january b
 | ------- | ------- |
 | [0001-two-sum](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0011-container-with-most-water/) | Medium |
+| [0014-longest-common-prefix](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
@@ -383,6 +384,7 @@ I have just started by coding journey basically started from since 1st january b
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0013-roman-to-integer/) | Easy |
+| [0014-longest-common-prefix](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0020-valid-parentheses/) | Easy |
 | [0067-add-binary](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0067-add-binary/) | Easy |
 | [0125-valid-palindrome](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0125-valid-palindrome/) | Easy |
@@ -724,6 +726,7 @@ I have just started by coding journey basically started from since 1st january b
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0014-longest-common-prefix/) | Easy |
 | [0208-implement-trie-prefix-tree](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 ## Interactive
 | Problem Name | Difficulty |
