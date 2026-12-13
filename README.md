@@ -99,6 +99,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0042-trapping-rain-water](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0042-trapping-rain-water/) | Hard |
 | [0045-jump-game-ii](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0045-jump-game-ii/) | Medium |
 | [0048-rotate-image](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0048-rotate-image/) | Medium |
+| [0051-n-queens](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0054-spiral-matrix/) | Medium |
 | [0066-plus-one](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0066-plus-one/) | Easy |
@@ -773,4 +774,12 @@ I have just started by coding journey basically started from since 1st january b
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2523-closest-prime-numbers-in-range](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0051-n-queens/) | Hard |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->
