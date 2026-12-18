@@ -206,6 +206,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0171-excel-sheet-column-number](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0172-factorial-trailing-zeroes](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0189-rotate-array](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0189-rotate-array/) | Medium |
+| [0258-add-digits](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0258-add-digits/) | Easy |
 | [0365-water-and-jug-problem](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0367-valid-perfect-square](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0367-valid-perfect-square/) | Easy |
 | [0441-arranging-coins](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0441-arranging-coins/) | Easy |
@@ -267,6 +268,7 @@ I have just started by coding journey basically started from since 1st january b
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0054-spiral-matrix/) | Medium |
 | [0067-add-binary](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0067-add-binary/) | Easy |
+| [0258-add-digits](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0258-add-digits/) | Easy |
 | [0682-baseball-game](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0682-baseball-game/) | Easy |
 | [0867-transpose-matrix](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0867-transpose-matrix/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
@@ -775,6 +777,7 @@ I have just started by coding journey basically started from since 1st january b
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0258-add-digits/) | Easy |
 | [2523-closest-prime-numbers-in-range](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
 ## Primality Test
 | Problem Name | Difficulty |
