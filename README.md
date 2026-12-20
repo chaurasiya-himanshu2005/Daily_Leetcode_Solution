@@ -211,6 +211,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0258-add-digits](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0258-add-digits/) | Easy |
 | [0365-water-and-jug-problem](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0367-valid-perfect-square](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0367-valid-perfect-square/) | Easy |
+| [0412-fizz-buzz](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0412-fizz-buzz/) | Easy |
 | [0441-arranging-coins](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0441-arranging-coins/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0509-fibonacci-number](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0509-fibonacci-number/) | Easy |
@@ -271,6 +272,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0054-spiral-matrix](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0054-spiral-matrix/) | Medium |
 | [0067-add-binary](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0067-add-binary/) | Easy |
 | [0258-add-digits](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0258-add-digits/) | Easy |
+| [0412-fizz-buzz](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0412-fizz-buzz/) | Easy |
 | [0682-baseball-game](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0682-baseball-game/) | Easy |
 | [0867-transpose-matrix](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0867-transpose-matrix/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
@@ -411,6 +413,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0242-valid-anagram](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0242-valid-anagram/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0389-find-the-difference/) | Easy |
+| [0412-fizz-buzz](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0412-fizz-buzz/) | Easy |
 | [0443-string-compression](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0443-string-compression/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [0856-score-of-parentheses](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0856-score-of-parentheses/) | Medium |
