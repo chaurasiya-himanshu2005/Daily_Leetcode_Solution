@@ -166,6 +166,7 @@ I have just started by coding journey basically started from since 1st january b
 | [1207-unique-number-of-occurrences](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1497-check-if-array-pairs-are-divisible-by-k/) | Medium |
+| [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1608-special-array-with-x-elements-greater-than-or-equal-x/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
@@ -306,6 +307,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0881-boats-to-save-people](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0881-boats-to-save-people/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1608-special-array-with-x-elements-greater-than-or-equal-x/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
@@ -374,6 +376,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0852-peak-index-in-a-mountain-array](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
+| [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1608-special-array-with-x-elements-greater-than-or-equal-x/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
