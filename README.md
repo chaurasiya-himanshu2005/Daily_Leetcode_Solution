@@ -231,6 +231,7 @@ I have just started by coding journey basically started from since 1st january b
 | [2739-total-distance-traveled](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2739-total-distance-traveled/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) | Easy |
 | [3870-count-commas-in-range](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3870-count-commas-in-range/) | Easy |
@@ -792,6 +793,7 @@ I have just started by coding journey basically started from since 1st january b
 | ------- | ------- |
 | [0258-add-digits](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0258-add-digits/) | Easy |
 | [2523-closest-prime-numbers-in-range](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Primality Test
 | Problem Name | Difficulty |
 | ------- | ------- |
