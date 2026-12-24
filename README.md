@@ -29,6 +29,7 @@ I have just started by coding journey basically started from since 1st january b
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1497-check-if-array-pairs-are-divisible-by-k/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [1679-max-number-of-k-sum-pairs](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2540-minimum-common-value](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2540-minimum-common-value/) | Easy |
@@ -77,6 +78,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0876-middle-of-the-linked-list](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0881-boats-to-save-people](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0881-boats-to-save-people/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1679-max-number-of-k-sum-pairs](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2540-minimum-common-value](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2540-minimum-common-value/) | Easy |
 ## Floyd's Cycle Finding Algorithm
@@ -169,6 +171,7 @@ I have just started by coding journey basically started from since 1st january b
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1608-special-array-with-x-elements-greater-than-or-equal-x/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [1679-max-number-of-k-sum-pairs](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1911-maximum-alternating-subsequence-sum/) | Medium |
@@ -310,6 +313,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0977-squares-of-a-sorted-array](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1608-special-array-with-x-elements-greater-than-or-equal-x/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
+| [1679-max-number-of-k-sum-pairs](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
