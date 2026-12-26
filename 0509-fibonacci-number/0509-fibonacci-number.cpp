@@ -1,15 +1,14 @@
 class Solution {
 public:
-    vector<int> dp;
-    int fibo(int n){
+    int fibo(int n, vector<int>& dp){
         if(n<=1) return n;
         if(dp[n] != -1) return dp[n];
-        int ans = fibo(n-1) + fibo(n-2);
+        int ans = fibo(n-1, dp) + fibo(n-2, dp);
         dp[n] = ans;
         return ans;
     }
     int fib(int n) {
-        dp.resize(n+1, -1);
-        return fibo(n);
+        vector<int> dp(n+1, -1);
+        return fibo(n, dp);
     }
 };
