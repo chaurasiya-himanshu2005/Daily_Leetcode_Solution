@@ -1,16 +1,15 @@
 class Solution {
 public:
-    int helper(int i, vector<int>& nums, vector<int>& dp){
-        if(i < 0) return 0;
-        if(i == 0) return nums[0];
-        if(dp[i] != -1) return dp[i];
-        int pick = nums[i] + helper(i-2, nums, dp);
-        int skip = helper(i-1, nums, dp);
-        return dp[i] = max(pick, skip);
+    int loot(int idx, vector<int>& nums, vector<int>& dp){ // idx 0 to n-1 
+        if(idx >= nums.size()) return 0;
+        if(dp[idx] != -1) return dp[idx];
+        int pick = nums[idx] + loot(idx+2,nums,dp);
+        int skip = loot(idx+1, nums, dp);
+        dp[idx] = max(pick, skip);
+        return dp[idx];
     }
     int rob(vector<int>& nums) {
-        int n = nums.size();
-       vector<int> dp(n+1, -1);
-        return helper(n-1, nums, dp);
+        vector<int> dp(nums.size(), -1);
+        return loot(0, nums, dp);
     }
 };
