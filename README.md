@@ -237,6 +237,7 @@ I have just started by coding journey basically started from since 1st january b
 | [2739-total-distance-traveled](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2739-total-distance-traveled/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
+| [3360-stone-removal-game](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3360-stone-removal-game/) | Easy |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
@@ -288,6 +289,7 @@ I have just started by coding journey basically started from since 1st january b
 | [1823-find-the-winner-of-the-circular-game](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2739-total-distance-traveled](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2739-total-distance-traveled/) | Easy |
+| [3360-stone-removal-game](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [4020-elevator-requests-i](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/4020-elevator-requests-i/) | Easy |
 ## Sorting
