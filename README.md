@@ -221,6 +221,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0172-factorial-trailing-zeroes](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0189-rotate-array](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0189-rotate-array/) | Medium |
 | [0258-add-digits](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0258-add-digits/) | Easy |
+| [0342-power-of-four](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0342-power-of-four/) | Easy |
 | [0365-water-and-jug-problem](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0367-valid-perfect-square](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0367-valid-perfect-square/) | Easy |
 | [0412-fizz-buzz](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0412-fizz-buzz/) | Easy |
@@ -456,6 +457,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0136-single-number](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0136-single-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0338-counting-bits](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0338-counting-bits/) | Easy |
+| [0342-power-of-four](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0342-power-of-four/) | Easy |
 | [0389-find-the-difference](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0389-find-the-difference/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
@@ -494,6 +496,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0021-merge-two-sorted-lists](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0050-powx-n](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0050-powx-n/) | Medium |
 | [0206-reverse-linked-list](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0206-reverse-linked-list/) | Easy |
+| [0342-power-of-four](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0342-power-of-four/) | Easy |
 | [0509-fibonacci-number](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0509-fibonacci-number/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
