@@ -122,6 +122,7 @@ I have just started by coding journey basically started from since 1st january b
 | [0119-pascals-triangle-ii](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0136-single-number](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0136-single-number/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0162-find-peak-element](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0162-find-peak-element/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -450,6 +451,7 @@ I have just started by coding journey basically started from since 1st january b
 | ------- | ------- |
 | [0067-add-binary](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0067-add-binary/) | Easy |
 | [0078-subsets](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0078-subsets/) | Medium |
+| [0136-single-number](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0136-single-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0338-counting-bits](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0338-counting-bits/) | Easy |
 | [0389-find-the-difference](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/0389-find-the-difference/) | Easy |
