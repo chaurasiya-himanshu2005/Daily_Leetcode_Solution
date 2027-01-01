@@ -241,6 +241,7 @@ I have just started by coding journey basically started from since 1st january b
 | [2523-closest-prime-numbers-in-range](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
 | [2739-total-distance-traveled](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2739-total-distance-traveled/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2965-find-missing-and-repeated-values/) | Easy |
+| [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3178-find-the-child-who-has-the-ball-after-k-seconds/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3360-stone-removal-game/) | Easy |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
@@ -295,6 +296,7 @@ I have just started by coding journey basically started from since 1st january b
 | [1823-find-the-winner-of-the-circular-game](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2739-total-distance-traveled](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/2739-total-distance-traveled/) | Easy |
+| [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3178-find-the-child-who-has-the-ball-after-k-seconds/) | Easy |
 | [3360-stone-removal-game](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [4020-elevator-requests-i](https://github.com/chaurasiya-himanshu2005/Daily_Leetcode_Solution/tree/main/4020-elevator-requests-i/) | Easy |
